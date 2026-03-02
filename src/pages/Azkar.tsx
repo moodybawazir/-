@@ -78,7 +78,7 @@ export default function Azkar() {
                 </button>
                 <button
                     onClick={() => setActiveTab('evening')}
-                    className={`flex-1 flex items-center justify-center gap-2 py-3 px-2 rounded-xl text-sm font-bold transition-all active:scale-95 ${activeTab === 'evening' ? 'bg-[#3b82f6] text-background-dark shadow-md' : 'text-silver hover:text-white'
+                    className={`flex-1 flex items-center justify-center gap-2 py-3 px-2 rounded-xl text-sm font-bold transition-all active:scale-95 ${activeTab === 'evening' ? 'bg-primary/80 text-background-dark shadow-md' : 'text-silver hover:text-white'
                         }`}
                 >
                     <Moon className="w-4 h-4" />
